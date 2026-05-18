@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SCOTT STUDIO 2026</title>
+    <link rel="stylesheet" href="scott_studio_2026-style.css" />
+</head>
+<body>
+<div class="bento-container">
+    <div class="header-bar">
+        <h1>SCOTT STUDIO 2026</h1>
+        <div class="action-group">
+            <button class="theme-toggle-btn" id="globalThemeToggleBtn">🌙 夜间模式</button>
+            <button class="mode-toggle-btn" id="modeToggleBtn">✏️ 编辑模式</button>
+        </div>
+    </div>
+
+    <div class="split-layout">
+        <div class="category-tree">
+            <div id="treeHeaderActions" class="tree-actions-bar" style="display: none;">
+                <button class="tree-icon-btn" id="addRootCatBtn">➕ 根类别</button>
+            </div>
+            <div id="categoryTreeContainer" class="tree-node"></div>
+        </div>
+        <div class="right-grid">
+            <div id="indexGrid" class="index-grid"></div>
+        </div>
+    </div>
+
+    <div class="backup-bar" id="backupBar">
+        <button class="backup-btn export" id="exportBackupBtn">📦 导出备份</button>
+        <button class="backup-btn import" id="importBackupBtn">📂 导入备份</button>
+    </div>
+</div>
+<script src="scott_studio_2026-script.js"></script>
+</body>
+</html>

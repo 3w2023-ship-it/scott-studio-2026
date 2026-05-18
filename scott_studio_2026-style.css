@@ -1,0 +1,676 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* 春天模式变量 (默认) */
+        :root {
+            --bg-primary: #f2f7f2;
+            --bg-primary-deep: #c8dcc8;
+            --bg-surface: rgba(255, 255, 255, 0.88);
+            --bg-surface-solid: #ffffff;
+            --text-primary: #1a3320;
+            --text-secondary: #4a6652;
+            --text-muted: #78997f;
+            --border-light: #d4e5d6;
+            --border-card: rgba(200, 215, 200, 0.6);
+            --chip-bg: #ffffff;
+            --chip-active-bg: #4a6652;
+            --chip-active-text: white;
+            --hover-bg: #e6f3e8;
+            --accent: #43a047;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+            --shadow-hover: 0 20px 30px -12px rgba(67, 160, 71, 0.2);
+            --modal-bg: white;
+            --tree-border: #c8dcc9;
+            --empty-bg: #f0f7f1;
+            --btn-secondary-bg: #e0ede1;
+            --btn-secondary-hover: #cddccf;
+            --gradient-start: #1b5e20;
+            --gradient-end: #66bb6a;
+            --icon-btn-bg: #f5faf6;
+            --icon-btn-hover: #d4e5d6;
+            --danger-color: #c62828;
+            --danger-hover: #8e0000;
+            --edit-icon-color: #3a5a40;
+            --glow-effect: none;
+        }
+
+        /* 夏天模式 */
+        body[data-theme="summer"] {
+            --bg-primary: #fffef5;
+            --bg-primary-deep: #e8dcc0;
+            --bg-surface: rgba(255, 255, 252, 0.9);
+            --bg-surface-solid: #ffffff;
+            --text-primary: #1a2740;
+            --text-secondary: #4a556a;
+            --text-muted: #f0c495;
+            --border-light: #e8e3c8;
+            --border-card: rgba(220, 215, 190, 0.6);
+            --chip-bg: #ffffff;
+            --chip-active-bg: #ff8f00;
+            --chip-active-text: white;
+            --hover-bg: #fbe7d1;
+            --accent: #ff8f00;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 20px 30px -12px rgba(255, 143, 0, 0.2);
+            --modal-bg: white;
+            --tree-border: #e0dac0;
+            --empty-bg: #fffde8;
+            --btn-secondary-bg: #f5f0dc;
+            --btn-secondary-hover: #f8e1cb;
+            --gradient-start: #ff8f00;
+            --gradient-end: #ecad8d;
+            --icon-btn-bg: #fafaf3;
+            --icon-btn-hover: #e8e3cc;
+            --danger-color: #c62828;
+            --danger-hover: #8e0000;
+            --edit-icon-color: #3a4a6a;
+            --glow-effect: none;
+        }
+
+        /* 秋天模式 */
+        body[data-theme="autumn"] {
+            --bg-primary: #fef9f3;
+            --bg-primary-deep: #e8d0b5;
+            --bg-surface: rgba(255, 250, 245, 0.9);
+            --bg-surface-solid: #fffaf5;
+            --text-primary: #3e2218;
+            --text-secondary: #5d3d2e;
+            --text-muted: #8d6e5d;
+            --border-light: #e8d5c0;
+            --border-card: rgba(220, 190, 160, 0.6);
+            --chip-bg: #fffaf5;
+            --chip-active-bg: #bf360c;
+            --chip-active-text: white;
+            --hover-bg: #fbe9e2;
+            --accent: #e65100;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 20px 30px -12px rgba(230, 81, 0, 0.2);
+            --modal-bg: #fffaf5;
+            --tree-border: #e0cdb5;
+            --empty-bg: #fef5e8;
+            --btn-secondary-bg: #f5e6d6;
+            --btn-secondary-hover: #e8d4c0;
+            --gradient-start: #bf360c;
+            --gradient-end: #ff8f00;
+            --icon-btn-bg: #faf5ef;
+            --icon-btn-hover: #e8d8c4;
+            --danger-color: #b71c1c;
+            --danger-hover: #7f0000;
+            --edit-icon-color: #5d3d2e;
+            --glow-effect: none;
+        }
+
+        /* 冬天模式 */
+        body[data-theme="winter"] {
+            --bg-primary: #f0f4f8;
+            --bg-primary-deep: #c8d4e4;
+            --bg-surface: rgba(255, 255, 255, 0.9);
+            --bg-surface-solid: #ffffff;
+            --text-primary: #1a2740;
+            --text-secondary: #3a5068;
+            --text-muted: #6a8098;
+            --border-light: #d4dde8;
+            --border-card: rgba(200, 210, 225, 0.6);
+            --chip-bg: #ffffff;
+            --chip-active-bg: #1e3a5f;
+            --chip-active-text: white;
+            --hover-bg: #e8eef8;
+            --accent: #2563eb;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+            --shadow-hover: 0 20px 30px -12px rgba(37, 99, 235, 0.2);
+            --modal-bg: white;
+            --tree-border: #c8d4e4;
+            --empty-bg: #f0f4fa;
+            --btn-secondary-bg: #e0e8f2;
+            --btn-secondary-hover: #cdd6e4;
+            --gradient-start: #1e3a5f;
+            --gradient-end: #60a5fa;
+            --icon-btn-bg: #f5f8fc;
+            --icon-btn-hover: #d4dde8;
+            --danger-color: #c62828;
+            --danger-hover: #8e0000;
+            --edit-icon-color: #3a5068;
+            --glow-effect: none;
+        }
+
+        /* 晚上模式 */
+        body[data-theme="evening"] {
+            --bg-primary: #0a0f1a;
+            --bg-primary-deep: #1a2540;
+            --bg-surface: rgba(30, 41, 59, 0.92);
+            --bg-surface-solid: #1e293b;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e6;
+            --text-muted: #94a3b8;
+            --border-light: #334155;
+            --border-card: rgba(71, 85, 105, 0.7);
+            --chip-bg: #1e293b;
+            --chip-active-bg: #7c3aed;
+            --chip-active-text: white;
+            --hover-bg: #334155;
+            --accent: #a78bfa;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+            --shadow-hover: 0 20px 30px -12px rgba(167, 139, 250, 0.35);
+            --modal-bg: #1e293b;
+            --tree-border: #334155;
+            --empty-bg: #1a2538;
+            --btn-secondary-bg: #334155;
+            --btn-secondary-hover: #475569;
+            --gradient-start: #c4b5fd;
+            --gradient-end: #7c3aed;
+            --icon-btn-bg: #2d3a4f;
+            --icon-btn-hover: #3b4a60;
+            --danger-color: #f87171;
+            --danger-hover: #ef4444;
+            --edit-icon-color: #e2e8f0;
+            --glow-effect: 0 0 12px rgba(167, 139, 250, 0.4);
+        }
+
+        body {
+            background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-primary-deep) 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            color: var(--text-primary);
+            min-height: 100vh;
+            transition: background 0.3s ease, color 0.2s ease;
+        }
+
+        body[data-theme="evening"] {
+            background: linear-gradient(180deg, var(--bg-primary-deep) 0%, var(--bg-primary) 100%);
+        }
+
+        .bento-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+            gap: 1rem;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+            flex-shrink: 0;
+        }
+
+        .mode-toggle-btn {
+            background: var(--btn-secondary-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 40px;
+            padding: 0.4rem 1rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: var(--text-primary);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .mode-toggle-btn:hover {
+            background: var(--btn-secondary-hover);
+            transform: translateY(-1px);
+        }
+
+        /* 备份操作栏 - 固定在右侧区域 */
+        .action-group {
+            display: flex;
+            gap: 0.8rem;
+            align-items: center;
+            margin-left: auto;
+        }
+
+        .backup-bar {
+            display: none;
+            gap: 0.8rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .backup-bar.show {
+            display: flex;
+        }
+
+        .backup-btn {
+            background: var(--btn-secondary-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 40px;
+            padding: 0.4rem 1rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: var(--text-primary);
+        }
+
+        .backup-btn.export {
+            background: var(--chip-active-bg);
+            border-color: var(--chip-active-bg);
+            color: white;
+        }
+
+        .backup-btn.import {
+            background: var(--bg-surface-solid);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .backup-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* 主题切换按钮 - 独立样式 */
+        .theme-toggle-btn {
+            background: var(--btn-secondary-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 40px;
+            padding: 0.4rem 1rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: var(--text-primary);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-left: 0.5rem;
+        }
+
+        .theme-toggle-btn:hover {
+            background: var(--btn-secondary-hover);
+            transform: translateY(-1px);
+        }
+
+        /* 左侧树状类别 + 右侧网格布局 */
+        .split-layout {
+            display: flex;
+            gap: 2rem;
+            margin-top: 0.5rem;
+        }
+
+        .category-tree {
+            width: 280px;
+            flex-shrink: 0;
+            background: var(--bg-surface);
+            backdrop-filter: blur(4px);
+            border-radius: 28px;
+            padding: 1.2rem 0.8rem;
+            border: 1px solid var(--border-card);
+            box-shadow: var(--shadow-sm);
+            height: fit-content;
+            max-height: calc(100vh - 150px);
+            overflow-y: auto;
+        }
+
+        .tree-node {
+            list-style: none;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        .tree-node-item {
+            position: relative;
+            margin: 4px 0;
+        }
+
+        .tree-node-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5px 0px;
+            border-radius: 16px;
+            cursor: pointer;
+            transition: all 0.15s;
+            background: transparent;
+            gap: 0px;
+            color: var(--text-primary);
+        }
+
+        .tree-node-content:hover {
+            background: var(--hover-bg);
+        }
+
+        .tree-node-content.active-cat {
+            background: var(--chip-active-bg);
+            color: var(--chip-active-text);
+        }
+
+        .tree-node-content.active-cat .cat-name {
+            color: var(--chip-active-text);
+        }
+
+        .tree-node-content .cat-icon {
+            font-size: 1rem;
+            min-width: 24px;
+        }
+
+        .cat-name {
+            flex: 1;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .tree-toggle {
+            cursor: pointer;
+            width: 22px;
+            text-align: center;
+            font-size: 0.75rem;
+            user-select: none;
+        }
+
+        .children-wrapper {
+            margin-left: 0px;
+            padding-left: 0px;
+            border-left: 2px solid var(--tree-border);
+        }
+
+        .edit-tree-actions {
+            display: flex;
+            gap: 8px;
+            opacity: 0.7;
+        }
+
+        .edit-tree-actions span {
+            font-size: 0.75rem;
+            cursor: pointer;
+            padding: 2px 4px;
+            border-radius: 8px;
+            transition: 0.1s;
+            color: var(--edit-icon-color);
+        }
+
+        .edit-tree-actions span:hover {
+            background: var(--btn-secondary-hover);
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .tree-node-content:hover .edit-tree-actions {
+            opacity: 1;
+        }
+
+        .right-grid {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .index-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .bento-card {
+            background: var(--bg-surface);
+            backdrop-filter: blur(2px);
+            border-radius: 28px;
+            padding: 1.2rem 1.3rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-card);
+            transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+            cursor: pointer;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-surface-solid);
+        }
+
+        /* 夜间模式额外增加轻微发光文字效果 */
+        body[data-theme="evening"] .bento-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+            word-break: break-word;
+        }
+
+        .card-desc {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+            margin-top: 4px;
+            opacity: 0.8;
+        }
+
+        .card-url-hint {
+            font-size: 0.7rem;
+            color: var(--accent);
+            margin-top: 0.6rem;
+            font-family: monospace;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .edit-controls {
+            margin-top: 0.8rem;
+            display: flex;
+            gap: 0.8rem;
+            justify-content: flex-end;
+            border-top: 1px solid var(--border-light);
+            padding-top: 0.7rem;
+        }
+
+        .icon-btn {
+            background: var(--icon-btn-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 30px;
+            padding: 0.3rem 0.9rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s;
+            color: var(--text-primary);
+        }
+
+        .icon-btn.edit-item {
+            color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .icon-btn.danger {
+            color: var(--danger-color);
+            border-color: var(--danger-color);
+        }
+
+        .icon-btn:hover {
+            background: var(--icon-btn-hover);
+            transform: scale(1.02);
+        }
+
+        .icon-btn.edit-item:hover {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .icon-btn.danger:hover {
+            background: var(--danger-color);
+            color: white;
+            border-color: var(--danger-color);
+        }
+
+        .empty-message {
+            text-align: center;
+            padding: 3rem;
+            background: var(--empty-bg);
+            border-radius: 2rem;
+            color: var(--text-muted);
+        }
+
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+
+        .modal-card {
+            background: var(--modal-bg);
+            max-width: 500px;
+            width: 90%;
+            border-radius: 32px;
+            padding: 1.8rem;
+            box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3);
+            color: var(--text-primary);
+            border: 1px solid var(--border-light);
+        }
+
+        .modal-card h3 {
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .modal-card input,
+        .modal-card textarea,
+        .modal-card select {
+            width: 100%;
+            padding: 0.7rem;
+            margin: 0.5rem 0 1rem;
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            font-family: inherit;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+        }
+
+        .modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        button.primary {
+            background: var(--chip-active-bg);
+            color: white;
+            border: none;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .tree-actions-bar {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            padding: 0 6px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .tree-icon-btn {
+            background: var(--btn-secondary-bg);
+            border: 1px solid var(--border-light);
+            border-radius: 40px;
+            padding: 4px 12px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: 0.1s;
+            color: var(--text-primary);
+        }
+
+        .tree-icon-btn:hover {
+            background: var(--btn-secondary-hover);
+            transform: translateY(-1px);
+        }
+
+        /* 左侧类别树内部的主题按钮隐藏，因为已经移到顶部 */
+        .tree-actions-bar .theme-toggle-btn-inside {
+            display: none;
+        }
+
+        /* Drag and drop styles */
+        .drag-handle {
+            cursor: grab;
+            opacity: 0.35;
+            font-size: 0.75rem;
+            padding: 0 2px;
+            user-select: none;
+            letter-spacing: -2px;
+            flex-shrink: 0;
+        }
+        .drag-handle:active {
+            cursor: grabbing;
+        }
+        .tree-node-content:hover .drag-handle {
+            opacity: 0.8;
+        }
+
+        .tree-node-content.dragging {
+            opacity: 0.35;
+        }
+        .tree-node-content.drag-over-before {
+            border-top: 2px solid var(--accent);
+        }
+        .tree-node-content.drag-over-after {
+            border-bottom: 2px solid var(--accent);
+        }
+
+        .bento-card.dragging {
+            opacity: 0.35;
+            transform: scale(0.97);
+        }
+        .bento-card.drag-over {
+            border: 2px dashed var(--accent);
+            transform: scale(1.02);
+            box-shadow: var(--shadow-hover);
+        }
+
+        @media (max-width: 760px) {
+            .split-layout {
+                flex-direction: column;
+            }
+
+            .category-tree {
+                width: 100%;
+                max-height: 320px;
+            }
+
+            .action-group {
+                width: 100%;
+                justify-content: flex-end;
+                margin-top: 0.5rem;
+            }
+
+            .header-bar {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .mode-toggle-btn {
+                align-self: flex-start;
+            }
+        }

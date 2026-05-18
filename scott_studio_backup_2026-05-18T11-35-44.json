@@ -1,0 +1,669 @@
+{
+  "nodes": {
+    "1778919280336-v49xxx0b": {
+      "id": "1778919280336-v49xxx0b",
+      "name": "开发工具",
+      "icon": "💠",
+      "childrenIds": [
+        "1778919280336-5ic7aolf",
+        "1778919280336-g5j1ies5"
+      ],
+      "parentId": null
+    },
+    "1778919280336-ye4ckgrp": {
+      "id": "1778919280336-ye4ckgrp",
+      "name": "数据分析",
+      "icon": "🚀",
+      "childrenIds": [],
+      "parentId": null
+    },
+    "1778919280336-38nybzxk": {
+      "id": "1778919280336-38nybzxk",
+      "name": "写作笔记",
+      "icon": "🖌️",
+      "childrenIds": [],
+      "parentId": null
+    },
+    "1778919280336-5ic7aolf": {
+      "id": "1778919280336-5ic7aolf",
+      "name": "版本控制",
+      "icon": "🐙",
+      "childrenIds": [],
+      "parentId": "1778919280336-v49xxx0b"
+    },
+    "1778919280336-g5j1ies5": {
+      "id": "1778919280336-g5j1ies5",
+      "name": "前端部署",
+      "icon": "⚡",
+      "childrenIds": [],
+      "parentId": "1778919280336-v49xxx0b"
+    },
+    "1778938998150-btc15s96": {
+      "id": "1778938998150-btc15s96",
+      "name": "AI 学习",
+      "icon": "⭐",
+      "childrenIds": [],
+      "parentId": null
+    },
+    "1778944483927-uaf67xrs": {
+      "id": "1778944483927-uaf67xrs",
+      "name": "极致幻想",
+      "icon": "🙀",
+      "childrenIds": [],
+      "parentId": null
+    },
+    "1778981117755-m9unhxbr": {
+      "id": "1778981117755-m9unhxbr",
+      "name": "AI",
+      "icon": "⭐",
+      "childrenIds": [
+        "1778981129489-4uvbin8w"
+      ],
+      "parentId": null
+    },
+    "1778981129489-4uvbin8w": {
+      "id": "1778981129489-4uvbin8w",
+      "name": "LLM",
+      "icon": "📁",
+      "childrenIds": [],
+      "parentId": "1778981117755-m9unhxbr"
+    },
+    "1779003564927-qjg3wfra": {
+      "id": "1779003564927-qjg3wfra",
+      "name": "真實世界",
+      "icon": "🌏",
+      "childrenIds": [],
+      "parentId": null
+    },
+    "1779017415268-vic2vomh": {
+      "id": "1779017415268-vic2vomh",
+      "name": "好聽音樂",
+      "icon": "🎸",
+      "childrenIds": [],
+      "parentId": null
+    },
+    "1779092078696-2hmlncb5": {
+      "id": "1779092078696-2hmlncb5",
+      "name": "知性人文",
+      "icon": "😊",
+      "childrenIds": [],
+      "parentId": null
+    }
+  },
+  "rootIds": [
+    "1778981117755-m9unhxbr",
+    "1778938998150-btc15s96",
+    "1778919280336-v49xxx0b",
+    "1778919280336-ye4ckgrp",
+    "1778919280336-38nybzxk",
+    "1778944483927-uaf67xrs",
+    "1779003564927-qjg3wfra",
+    "1779017415268-vic2vomh",
+    "1779092078696-2hmlncb5"
+  ],
+  "items": [
+    {
+      "id": "1778919280336-pdmnkm2z",
+      "title": "GitHub",
+      "url": "https://github.com",
+      "desc": "代码仓库与协作",
+      "categoryId": "1778919280336-5ic7aolf"
+    },
+    {
+      "id": "1778919280336-sx5wpa6a",
+      "title": "Vercel",
+      "url": "https://vercel.com",
+      "desc": "前端部署平台",
+      "categoryId": "1778919280336-g5j1ies5"
+    },
+    {
+      "id": "1778919280336-xjr3qhde",
+      "title": "Obsidian",
+      "url": "https://obsidian.md",
+      "desc": "知识库核心",
+      "categoryId": "1778919280336-38nybzxk"
+    },
+    {
+      "id": "1778919280336-thzcsb1o",
+      "title": "Tableau Public",
+      "url": "https://public.tableau.com",
+      "desc": "数据可视化",
+      "categoryId": "1778919280336-ye4ckgrp"
+    },
+    {
+      "id": "1778939228899-carceqpl",
+      "title": "秋芝2046",
+      "url": "https://www.youtube.com/@qiuzhi2046/videos",
+      "desc": "秋芝2046@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939293050-j8r44hgm",
+      "title": "木子AI研究所",
+      "url": "https://www.youtube.com/@muziailab/videos",
+      "desc": "木子AI研究所@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939364874-5hwcow8b",
+      "title": "傑克自動化AI教學",
+      "url": "https://www.youtube.com/@%E5%82%91%E5%85%8B%E8%87%AA%E5%8B%95%E5%8C%96AI%E6%95%99%E5%AD%B8/videos",
+      "desc": "傑克自動化AI教學@youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939415501-3gxuanlt",
+      "title": "馬克的技術工作坊",
+      "url": "https://www.youtube.com/@%E9%A9%AC%E5%85%8B%E7%9A%84%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C%E5%9D%8A/videos",
+      "desc": "馬克的技術工作坊@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939458107-9kvk83qm",
+      "title": "大模型学习教程",
+      "url": "https://www.youtube.com/@%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AD%A6%E4%B9%A0%E6%95%99%E7%A8%8B",
+      "desc": "大模型学习教程@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939515028-h7hykkar",
+      "title": "Gary Chen",
+      "url": "https://www.youtube.com/@garytalksstuff/videos",
+      "desc": "Gary Chen@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939582901-zn9wnig8",
+      "title": "PAPAYA 電腦教室",
+      "url": "https://www.youtube.com/@papayaclass/videos",
+      "desc": "PAPAYA 電腦教室@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939665414-b1gam39q",
+      "title": "七七行銷筆記",
+      "url": "https://www.youtube.com/@77MediaBook/videos",
+      "desc": "七七行銷筆記@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939713107-xzt705rm",
+      "title": "學長Ethan",
+      "url": "https://www.youtube.com/@TikTokEthan/videos",
+      "desc": "學長Ethan@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939834034-cf7wcbvn",
+      "title": "AI進化論-花生",
+      "url": "https://www.youtube.com/@alchain/videos",
+      "desc": "AI進化論-花生@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778939917384-pis6h3vn",
+      "title": "code秘密花园",
+      "url": "https://www.youtube.com/@garden-conard/videos",
+      "desc": "code秘密花园@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778940023873-9gxw3gvv",
+      "title": "Serena心心加州",
+      "url": "https://www.youtube.com/@serena_xinxin/videos",
+      "desc": "Serena心心加州@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778940099103-pndpba97",
+      "title": "追日Gucci-AI效率革命聯盟",
+      "url": "https://www.youtube.com/@GuccixAI/videos",
+      "desc": "追日Gucci-AI效率革命聯盟@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778940239052-fne34lva",
+      "title": "AI超元域",
+      "url": "https://www.youtube.com/@AIsuperdomain/videos",
+      "desc": "AI超元域@Youtube, Claude Code",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778940310044-oif1fr0j",
+      "title": "網際之星開發實驗室 自動化 × AI",
+      "url": "https://www.youtube.com/@CyberstarLab",
+      "desc": "網際之星開發實驗室 自動化 × AI@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778940536298-qd2p9nzf",
+      "title": "赵小珺播客",
+      "url": "https://www.youtube.com/@xiaojunpodcast/videos",
+      "desc": "赵小珺播客@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778944585551-pybnxe4y",
+      "title": "lift on ⭐",
+      "url": "https://www.youtube.com/@lift.on./videos",
+      "desc": "lift on@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778944629115-0i17tyat",
+      "title": "Dream Mansion Escape",
+      "url": "https://www.youtube.com/@DreamMansionEscape",
+      "desc": "Dream Mansion Escape@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778945042468-j5iw8rre",
+      "title": "melodysheep",
+      "url": "https://www.youtube.com/@melodysheep",
+      "desc": "melodysheep@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778945331496-mwkuvuq1",
+      "title": "Cosmic Echo",
+      "url": "https://www.youtube.com/@CosmicEcho10x/videos",
+      "desc": "Cosmic Echo@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778945711154-zsg6qoz4",
+      "title": "The Dream Metropolis",
+      "url": "https://www.youtube.com/@TheDreamMetropolis/videos",
+      "desc": "The Dream Metropolis@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778945827472-cgx37bgc",
+      "title": "Ocean City 2090",
+      "url": "https://www.youtube.com/@OceanCity2090-1/videos",
+      "desc": "Ocean City 2090@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778945878438-lsg57mvd",
+      "title": "Fantasy Realms",
+      "url": "https://www.youtube.com/@FantasyRealmsart/videos",
+      "desc": "Fantasy Realms@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778945974122-s7ryc11w",
+      "title": "12K VIDEO ULTRA HD",
+      "url": "https://www.youtube.com/@12KVIDEOULTRAHD./videos",
+      "desc": "12K VIDEO ULTRA HD@Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1778946063487-lgjibvnp",
+      "title": "VIATMOS",
+      "url": "https://www.youtube.com/@Viatmos/videos",
+      "desc": "VIATMOS@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778946166622-1s277h2f",
+      "title": "Fantasy Universe",
+      "url": "https://www.youtube.com/@FantasyUniverse-z7p/videos",
+      "desc": "Fantasy Universe@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778946315913-pgxu80st",
+      "title": "Celest Fantasy",
+      "url": "https://www.youtube.com/@CelestFantasy/videos",
+      "desc": "Celest Fantasy@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1778946462090-xkkfpua4",
+      "title": "Xuan_酱",
+      "url": "https://www.youtube.com/@Xuan_%E9%85%B1",
+      "desc": "Xuan_酱@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1778981162395-px9qmjg2",
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "desc": "Open AI ChatGPT",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778981236512-7couog8j",
+      "title": "Gemini",
+      "url": "https://gemini.google.com/app",
+      "desc": "Google Gemini",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778981867496-8evm9xd1",
+      "title": "Claude",
+      "url": "https://claude.ai/",
+      "desc": "Anthropic Claude",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778981984668-ba0m3bnw",
+      "title": "DeepSeek",
+      "url": "https://www.deepseek.com/",
+      "desc": "DeepSeek，中国",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982072728-jovm2gli",
+      "title": "Grok",
+      "url": "https://x.ai/",
+      "desc": "X.AI Grok",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982151423-j9ocpncg",
+      "title": "Meta AI",
+      "url": "https://www.meta.ai/",
+      "desc": "Meta AI",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982296558-ldfzsnhi",
+      "title": "千问",
+      "url": "https://qwen.ai/home",
+      "desc": "Alibaba Qwen",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982396564-kui2xsr1",
+      "title": "豆包",
+      "url": "https://www.doubao.com/chat/",
+      "desc": "ByteDance Doubao",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982561149-lk2w5141",
+      "title": "元宝",
+      "url": "https://yuanbao.tencent.com/chat",
+      "desc": "Tencent YuanBao",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982643527-4wt80z9w",
+      "title": "KIMI",
+      "url": "https://www.kimi.com/",
+      "desc": "Moonshot KIMI",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982794566-76x4oufd",
+      "title": "GLM",
+      "url": "https://bigmodel.cn/",
+      "desc": "BigModel GLM",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1778982964440-md1xa408",
+      "title": "MiMo",
+      "url": "https://mimo.xiaomi.com/zh/",
+      "desc": "Xiaomi MiMo",
+      "categoryId": "1778981129489-4uvbin8w"
+    },
+    {
+      "id": "1779014488268-12vfbpxi",
+      "title": "星閾",
+      "url": "https://www.youtube.com/@Star-Verge",
+      "desc": "星閾@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1779014554780-gknn54vs",
+      "title": "OLED Zone",
+      "url": "https://www.youtube.com/@OLEDZone/videos",
+      "desc": "OLED Zone@Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1779014795380-jhlqjv28",
+      "title": "Clever Spaces Girl",
+      "url": "https://www.youtube.com/@CleverSpacesGirl/videos",
+      "desc": "Clever Spaces Girl@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1779015157396-1ze9t0qe",
+      "title": "EvolveInTime",
+      "url": "https://www.youtube.com/@EvolveInTime",
+      "desc": "EvolveInTime@Youtube",
+      "categoryId": "1778944483927-uaf67xrs"
+    },
+    {
+      "id": "1779016443939-h6d3hf6f",
+      "title": "8K Earth",
+      "url": "https://www.youtube.com/@8kEarth/videos",
+      "desc": "8K Earth!Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1779016539995-2ch45nhv",
+      "title": "星球研究所 Institute for Planets",
+      "url": "https://www.youtube.com/@instituteforplanets/videos",
+      "desc": "星球研究所 Institute for Planets@Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1779017209771-4ajj0n51",
+      "title": "YAHA学堂",
+      "url": "https://www.youtube.com/@YAHAClass/videos",
+      "desc": "YAHA学堂@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1779017452195-y6xkg79t",
+      "title": "Deep Melody Lab",
+      "url": "https://www.youtube.com/@DeepMelodyLab",
+      "desc": "Deep Melody Lab@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779017530563-172kk6fr",
+      "title": "Oak & Ivory Jazz",
+      "url": "https://www.youtube.com/@OakIvoryJazz",
+      "desc": "Oak & Ivory Jazz@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779017664571-xvokt5ug",
+      "title": "Top Culture",
+      "url": "https://www.youtube.com/@TopCultureTV/videos",
+      "desc": "Top Culture@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779017689387-414x31jv",
+      "title": "治愈系影視工作室",
+      "url": "https://www.youtube.com/@healing-videos/videos",
+      "desc": "治愈系影視工作室@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779017760011-pt5zp4ua",
+      "title": "Scenic Relaxation",
+      "url": "https://www.youtube.com/@ScenicRelaxationFilms/videos",
+      "desc": "Scenic Relaxation@Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1779017823427-wol7wpg2",
+      "title": "True Happiness",
+      "url": "https://www.youtube.com/@truehappiness.888/videos",
+      "desc": "True Happiness@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779018283395-hv1e8jgu",
+      "title": "8K Paradise",
+      "url": "https://www.youtube.com/@8kparadise/videos",
+      "desc": "8K Paradise@Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1779018388091-jeucqaje",
+      "title": "Onepixmusicvibes",
+      "url": "https://www.youtube.com/@onepixmusicvibes/videos",
+      "desc": "Onepixmusicvibes@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779089978285-pwddtair",
+      "title": "Somewhere Quiet",
+      "url": "https://www.youtube.com/@somewhere_quiet_ambience",
+      "desc": "Somewhere Quiet@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090060099-6xuxzwci",
+      "title": "Velvet Jazz Lounge ⭐",
+      "url": "https://www.youtube.com/@VelvetJazzLounge07ae/videos",
+      "desc": "Velvet Jazz Lounge@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090134029-xepxa83x",
+      "title": "YUCHIN'S TAOIST HEALING",
+      "url": "https://www.youtube.com/@taoist-healing",
+      "desc": "YUCHIN'S TAOIST HEALING@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090223404-grbl8plu",
+      "title": "Ghibli Piano Collection",
+      "url": "https://www.youtube.com/@Ghibli.PianoCollection/videos",
+      "desc": "Ghibli Piano Collection@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090348133-ym4iz4pe",
+      "title": "dhe Perissann",
+      "url": "https://www.youtube.com/@dheperissann/videos",
+      "desc": "dhe Perissann@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090382933-j811rcsy",
+      "title": "Malte Marten",
+      "url": "https://www.youtube.com/@MalteMarten/videos",
+      "desc": "Malte Marten@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090445416-z6n1exbd",
+      "title": "Zen Bamboo Water",
+      "url": "https://www.youtube.com/@ZenBambooWater-u9r",
+      "desc": "Zen Bamboo Water@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779090596276-1xcjw2os",
+      "title": "輕音樂 Feather Cozy",
+      "url": "https://www.youtube.com/@FeatherCozy/videos",
+      "desc": "輕音樂 Feather Cozy@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779091258755-f4u85j8u",
+      "title": "Peaceful World 4K",
+      "url": "https://www.youtube.com/@PeacefulWorld4K_2301/videos",
+      "desc": "Peaceful World 4K@Youtube",
+      "categoryId": "1779003564927-qjg3wfra"
+    },
+    {
+      "id": "1779091605328-gzbl17tr",
+      "title": "赋范课堂",
+      "url": "https://www.youtube.com/@%E8%B5%8B%E8%8C%83%E8%AF%BE%E5%A0%82/videos",
+      "desc": "赋范课堂@Youtube",
+      "categoryId": "1778938998150-btc15s96"
+    },
+    {
+      "id": "1779091851073-cuoyw4xt",
+      "title": "室内设计音乐⭐",
+      "url": "https://www.youtube.com/@yeher-t9n",
+      "desc": "yeher@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779092202003-ihxjo7p9",
+      "title": "樊登讀書",
+      "url": "https://www.youtube.com/@fandengdushu-fanshu/videos",
+      "desc": "樊登讀書@Youtube",
+      "categoryId": "1779092078696-2hmlncb5"
+    },
+    {
+      "id": "1779092285164-bvlgwi5q",
+      "title": "左为",
+      "url": "https://www.youtube.com/@zuowei/videos",
+      "desc": "左为@Youtube",
+      "categoryId": "1779092078696-2hmlncb5"
+    },
+    {
+      "id": "1779092339245-z1h9snry",
+      "title": "烽火照東南",
+      "url": "https://www.youtube.com/@FHZDN/videos",
+      "desc": "烽火照東南@Youtube",
+      "categoryId": "1779092078696-2hmlncb5"
+    },
+    {
+      "id": "1779092732092-yglajm37",
+      "title": "FM Jazz Bar",
+      "url": "https://www.youtube.com/@Bar-Time-Jazz-f3j/videos",
+      "desc": "FM Jazz Bar@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779093095399-5b0azvbe",
+      "title": "AZ Soft Jazz⭐",
+      "url": "https://www.youtube.com/watch?v=FFVaNe5GWCc",
+      "desc": "AZ Soft Jazz@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779093378612-1drjbov6",
+      "title": "Luxury Apartment Jazz",
+      "url": "https://www.youtube.com/@LuxuryApartmentJazz/videos",
+      "desc": "Luxury Apartment Jazz@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    },
+    {
+      "id": "1779097726348-t3gl2w11",
+      "title": "人文記實錄",
+      "url": "https://www.youtube.com/@qingpi2/videos",
+      "desc": "人文記實錄@Youtube",
+      "categoryId": "1779092078696-2hmlncb5"
+    },
+    {
+      "id": "1779097780415-nu52m8ip",
+      "title": "吳淡如人生實用商學院",
+      "url": "https://www.youtube.com/@betty_wu/videos",
+      "desc": "吳淡如人生實用商學院@Youtube",
+      "categoryId": "1779092078696-2hmlncb5"
+    },
+    {
+      "id": "1779097853631-sogw6haj",
+      "title": "意公子",
+      "url": "https://www.youtube.com/@EYart-yigongzi/videos",
+      "desc": "意公子@Youtube",
+      "categoryId": "1779092078696-2hmlncb5"
+    },
+    {
+      "id": "1779104049515-eurravpx",
+      "title": "Ambient Nightscapes",
+      "url": "https://www.youtube.com/@AmbientNightscapes/videos",
+      "desc": "Ambient Nightscapes@Youtube",
+      "categoryId": "1779017415268-vic2vomh"
+    }
+  ],
+  "theme": "evening",
+  "exportDate": "2026-05-18T11:35:44.356Z",
+  "version": "1.0"
+}
